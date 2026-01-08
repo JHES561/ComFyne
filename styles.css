@@ -1,0 +1,80 @@
+:root {
+    --dark: #005461;
+    --medium: #0C7779;
+    --main: #249E94;
+    --light: #3BC1A8;
+    --bg: #f5fefe;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #222;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--main), var(--light));
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    color: var(--dark);
+}
+
+.price {
+    font-weight: bold;
+    color: var(--medium);
+    margin-top: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--medium);
+    color: white;
+}
+
+ 
